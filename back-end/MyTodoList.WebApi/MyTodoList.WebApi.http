@@ -1,0 +1,6 @@
+@MyTodoList.WebApi_HostAddress = http://localhost:5202
+
+GET {{MyTodoList.WebApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

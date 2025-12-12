@@ -1,0 +1,117 @@
+$border-color: #d9d9d9;
+$bg-light: #fafafa;
+$text-secondary: #666;
+$border-radius: 6px;
+$spacing-sm: 8px;
+$spacing-md: 12px;
+$spacing-lg: 16px;
+$transition-base: 0.2s;
+
+@mixin custom-scrollbar {
+  &::-webkit-scrollbar {
+    width: 8px;
+  }
+
+  &::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 4px;
+  }
+
+  &::-webkit-scrollbar-thumb {
+    background: #888;
+    border-radius: 4px;
+    transition: background $transition-base ease;
+
+    &:hover {
+      background: #555;
+    }
+  }
+}
+
+.label-form {
+  &__new-label-container {
+    margin-bottom: $spacing-lg;
+    padding: $spacing-md;
+    border: 1px solid $border-color;
+    border-radius: $border-radius;
+    background-color: $bg-light;
+    transition: box-shadow 0.3s ease;
+
+    &:hover {
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+    }
+  }
+
+  &__section-title {
+    font-weight: 500;
+    margin-bottom: $spacing-sm;
+  }
+
+  &__space-container {
+    width: 100%;
+  }
+
+  &__input-group {
+    width: 100%;
+    margin-bottom: $spacing-sm;
+  }
+
+  &__name-input {
+    flex: 1;
+  }
+
+  &__preview-container {
+    display: flex;
+    align-items: center;
+    gap: $spacing-sm;
+  }
+
+  &__preview-label {
+    font-size: 12px;
+    color: $text-secondary;
+  }
+
+  &__labels-list-container {
+    max-height: 200px;
+    overflow-y: auto;
+    border: 1px solid $border-color;
+    border-radius: $border-radius;
+    padding: $spacing-md;
+
+    @include custom-scrollbar;
+  }
+
+  &__labels-list {
+    width: 100%;
+  }
+
+  &__label-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 4px 0;
+    transition: background-color $transition-base ease;
+    border-radius: 4px;
+    padding: $spacing-sm;
+    margin: 2px 0;
+
+    &:hover {
+      background-color: $bg-light;
+
+      .label-form__delete-button {
+        opacity: 1;
+      }
+    }
+  }
+
+  &__delete-button {
+    width: 24px;
+    height: 24px;
+    opacity: 0.6;
+    transition: opacity $transition-base ease;
+
+    &:hover {
+      opacity: 1;
+    }
+  }
+}

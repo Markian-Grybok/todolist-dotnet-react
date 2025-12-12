@@ -1,0 +1,16 @@
+.job-list {
+  &-empty-state {
+    text-align: center;
+    padding: 40px 20px;
+    color: #8c8c8c;
+    border: 2px dashed #d9d9d9;
+    border-radius: 8px;
+    transition: all 0.2s ease;
+  }
+
+  &-empty-icon {
+    font-size: 32px;
+    margin-bottom: 8px;
+  }
+
+}

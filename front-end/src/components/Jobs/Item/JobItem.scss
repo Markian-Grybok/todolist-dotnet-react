@@ -1,0 +1,100 @@
+.job-item {
+  position: relative;
+  cursor: grab;
+
+  &--dragging {
+    opacity: 0.4;
+    cursor: grabbing;
+  }
+
+  &--moving {
+    cursor: wait;
+  }
+
+  &--drag-over {
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2);
+  }
+
+  &--drag-over-top {
+    border-top: 2px solid grey;
+    border-bottom: none;
+  }
+
+  &--drag-over-bottom {
+    border-top: none;
+    border-bottom: 2px solid grey;
+  }
+}
+
+.job-card {
+  margin-bottom: 12px;
+  border-radius: 8px;
+  border: 1px solid #f0f0f0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  transition: all 0.2s ease;
+
+  &:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  }
+}
+
+.job-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 12px;
+}
+
+.job-title {
+  font-size: 14px;
+  margin: 0;
+  flex: 1;
+  font-weight: 600;
+}
+
+.job-description {
+  display: block;
+  margin-bottom: 12px;
+  color: #666;
+  line-height: 1.4;
+  font-size: 12px;
+}
+
+.job-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.job-deadline {
+  font-size: 12px;
+  color: #8c8c8c;
+}
+
+.job-labels {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.job-label {
+  margin: 0;
+  border-radius: 4px;
+  font-size: 10px;
+  border: none;
+  padding: 1px 6px;
+}
+
+.job-moving-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(255, 255, 255, 0.85);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  z-index: 10;
+}

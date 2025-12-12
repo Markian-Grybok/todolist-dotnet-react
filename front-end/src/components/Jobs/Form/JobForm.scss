@@ -1,0 +1,26 @@
+.job-form {
+  &-modal {
+    top: 20px;
+  }
+
+  &-delete-btn {
+    float: left;
+  }
+
+  &-divider {
+    margin: 16px 0;
+  }
+
+  &-title-input {
+    max-width: 100%;
+  }
+
+  &-description-textarea {
+    resize: vertical;
+    min-height: 80px;
+  }
+
+  &-date-picker {
+    width: 100%;
+  }
+}
